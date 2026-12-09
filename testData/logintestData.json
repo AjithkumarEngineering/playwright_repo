@@ -42,6 +42,12 @@
       "username": "",
       "password": "",
       "error": "Epic sadface: Username is required"
+    },
+    {
+      "name": "both fields empty",
+      "username": "",
+      "password": "",
+      "error": "Epic sadface: Username is required"
     }
   ]
 }
